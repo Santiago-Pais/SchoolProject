@@ -7,9 +7,6 @@
 <hr/>
 
 <p align="center">
-  <img width="70%" src="https://raw.githubusercontent.com/Afk-cracked/SchoolProject/refs/heads/main/ignore/assets/cat.jpeg?token=GHSAT0AAAAAAC7T73NDEAUV57TLQ3FNOC64Z57TT3Q" title="Project Preview">
-</p>
-<p align="center">
 <a href="https://discord.gg/Kz9knjPE">
 <img src="https://dcbadge.vercel.app/api/server/Kz9knjPE">
 </a>
