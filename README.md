@@ -6,11 +6,7 @@
 
 <hr/>
 
-<p align="center">
-  <a href="https://imgur.com/PUDDKvP">
-    <img width="70%" src="https://imgur.com/PUDDKvP" title="Project Preview">
-  </a>
-</p>
+
 <p align="center">
   <a href="https://discord.gg/Kz9knjPE">
     <img src="https://dcbadge.vercel.app/api/server/Kz9knjPE">
