@@ -1,4 +1,4 @@
-# SchoolProject
+# Tan-flo-Work
 
 # Tan-flo-Work, is currently in <strong>WIP</strong>. Development is ongoing to bring a seamless experience.
 
