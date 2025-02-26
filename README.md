@@ -7,6 +7,9 @@
 <hr/>
 
 <p align="center">
+  <img width="70%" src="https://raw.githubusercontent.com/Afk-cracked/SchoolProject/refs/heads/main/ignore/assets/cat.jpeg?token=GHSAT0AAAAAAC7T73NDEAUV57TLQ3FNOC64Z57TT3Q" title="Project Preview">
+</p>
+<p align="center">
 <a href="https://discord.gg/Kz9knjPE">
 <img src="https://dcbadge.vercel.app/api/server/Kz9knjPE">
 </a>
@@ -23,10 +26,10 @@ It is currently in active development and new features are being added regularly
 <table>
 	<tr>
 		<td width="600">
-			<img src="https://imgur.com/PUDDKvP" height="100%">
+			<img src="https://raw.githubusercontent.com/Afk-cracked/SchoolProject/refs/heads/main/ignore/assets/cat.jpeg?token=GHSAT0AAAAAAC7T73NDEAUV57TLQ3FNOC64Z57TT3Q" height="100%">
 		</td>
 		<td width="600">
-			<img src="https://imgur.com/xF1mkTC" height="100%">
+			<img src="https://raw.githubusercontent.com/Afk-cracked/SchoolProject/refs/heads/main/ignore/assets/IMG_2963.png?token=GHSAT0AAAAAAC7T73NC2ADHCTLIG4WPLSNEZ57TSUQ" height="100%">
 		</td>
 	</tr>
 </table>
