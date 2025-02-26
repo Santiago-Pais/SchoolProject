@@ -1,37 +1,32 @@
 # SchoolProject
 
-# ProjectName, is currently in <strong>WIP</strong>. Development is ongoing to bring a seamless experience.
+# Tan-flo-Work, is currently in <strong>WIP</strong>. Development is ongoing to bring a seamless experience.
 
 <h1>DOES NOT WORK YET.</h1>
 
 <hr/>
 
-
 <p align="center">
-  <a href="https://discord.gg/Kz9knjPE">
-    <img src="https://dcbadge.vercel.app/api/server/Kz9knjPE">
-  </a>
+<a href="https://discord.gg/Kz9knjPE">
+<img src="https://dcbadge.vercel.app/api/server/Kz9knjPE">
+</a>
 </p>
-<h3 align="center">ProjectName | A Seamless Login & Scheduling System</h3>
+<h3 align="center">Tan-flo-Work | A Seamless Login & Scheduling System</h3>
 
 <hr/>
 
 # About
-ProjectName is an open-source interface for seamless user authentication and meeting scheduling. The goal is to provide a minimal yet powerful system for login, sign-up, and calendar-based meeting organization.<br>
+Tan-flo-Work is an open-source interface for seamless user authentication and meeting scheduling. The goal is to provide a minimal yet powerful system for login, sign-up, and calendar-based meeting organization.<br>
 It is currently in active development and new features are being added regularly.
 
 ## Screenshots
 <table>
 	<tr>
 		<td width="600">
-			<a href="https://imgur.com/PUDDKvP">
-				<img src="https://imgur.com/PUDDKvP" height="100%">
-			</a>
+			<img src="https://imgur.com/PUDDKvP" height="100%">
 		</td>
 		<td width="600">
-			<a href="https://imgur.com/xF1mkTC">
-				<img src="https://imgur.com/xF1mkTC" height="100%">
-			</a>
+			<img src="https://imgur.com/xF1mkTC" height="100%">
 		</td>
 	</tr>
 </table>
