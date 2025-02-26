@@ -1,6 +1,6 @@
 # SchoolProject
 
-# SchoolProject, is currently in <strong>WIP</strong>. Development is ongoing to bring a seamless experience.
+# ProjectName, is currently in <strong>WIP</strong>. Development is ongoing to bring a seamless experience.
 
 <h1>DOES NOT WORK YET.</h1>
 
