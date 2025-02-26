@@ -1,6 +1,5 @@
 # SchoolProject
 
-
 # ProjectName, is currently in <strong>WIP</strong>. Development is ongoing to bring a seamless experience.
 
 <h1>DOES NOT WORK YET.</h1>
@@ -8,11 +7,11 @@
 <hr/>
 
 <p align="center">
-  <img width="70%" src="IMAGE_LINK_HERE" title="Project Preview">
+  <img width="70%" src="https://imgur.com/PUDDKvP" title="Project Preview">
 </p>
 <p align="center">
-<a href="[DISCORD_INVITE_LINK_HERE](https://discord.gg/Kz9knjPE)">
-<img src="https://dcbadge.vercel.app/api/server/[DISCORD_INVITE_HERE](https://discord.gg/Kz9knjPE)">
+<a href="https://discord.gg/Kz9knjPE">
+<img src="https://dcbadge.vercel.app/api/server/Kz9knjPE">
 </a>
 </p>
 <h3 align="center">ProjectName | A Seamless Login & Scheduling System</h3>
@@ -27,10 +26,10 @@ It is currently in active development and new features are being added regularly
 <table>
 	<tr>
 		<td width="600">
-			<img src="IMAGE_LINK_1_HERE" height="100%">
+			<img src="https://imgur.com/PUDDKvP" height="100%">
 		</td>
 		<td width="600">
-			<img src="IMAGE_LINK_2_HERE" height="100%">
+			<img src="https://imgur.com/xF1mkTC" height="100%">
 		</td>
 	</tr>
 </table>
@@ -42,32 +41,6 @@ It is currently in active development and new features are being added regularly
 - User roles & permissions
 - Calendar integration for scheduling meetings
 - Email notifications & reminders
-- Responsive UI for desktop & mobile
-- API support for third-party integrations
-
-## Tech Stack
-A modern stack for high performance:
-- **Frontend:** React.js & Tailwind CSS
-- **Backend:** Node.js (Express)
-- **Database:** PostgreSQL / MongoDB
-- **Authentication:** JWT & OAuth
-- **Deployment:** Docker & CI/CD
-
-## How to Install & Run
-To get started, follow these steps:
-```sh
-# Clone the repository
-git clone https://github.com/yourusername/ProjectName.git
-
-# Navigate to the project folder
-cd ProjectName
-
-# Install dependencies
-npm install
-
-# Run development server
-npm start
-```
 
 ## Roadmap
 We are actively working on the following:
@@ -75,7 +48,7 @@ We are actively working on the following:
 - [ ] Calendar-based meeting scheduling
 - [ ] Email notifications
 - [ ] User dashboard & admin panel
-- [ ] Final UI/UX improvements
+- [ ] Final UI
 
 <hr/>
 
