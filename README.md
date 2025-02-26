@@ -7,12 +7,14 @@
 <hr/>
 
 <p align="center">
-  <img width="70%" src="https://imgur.com/PUDDKvP" title="Project Preview">
+  <a href="https://imgur.com/PUDDKvP">
+    <img width="70%" src="https://imgur.com/PUDDKvP" title="Project Preview">
+  </a>
 </p>
 <p align="center">
-<a href="https://discord.gg/Kz9knjPE">
-<img src="https://dcbadge.vercel.app/api/server/Kz9knjPE">
-</a>
+  <a href="https://discord.gg/Kz9knjPE">
+    <img src="https://dcbadge.vercel.app/api/server/Kz9knjPE">
+  </a>
 </p>
 <h3 align="center">ProjectName | A Seamless Login & Scheduling System</h3>
 
@@ -26,10 +28,14 @@ It is currently in active development and new features are being added regularly
 <table>
 	<tr>
 		<td width="600">
-			<img src="https://imgur.com/PUDDKvP" height="100%">
+			<a href="https://imgur.com/PUDDKvP">
+				<img src="https://imgur.com/PUDDKvP" height="100%">
+			</a>
 		</td>
 		<td width="600">
-			<img src="https://imgur.com/xF1mkTC" height="100%">
+			<a href="https://imgur.com/xF1mkTC">
+				<img src="https://imgur.com/xF1mkTC" height="100%">
+			</a>
 		</td>
 	</tr>
 </table>
