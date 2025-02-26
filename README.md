@@ -11,8 +11,8 @@
   <img width="70%" src="IMAGE_LINK_HERE" title="Project Preview">
 </p>
 <p align="center">
-<a href="DISCORD_INVITE_LINK_HERE">
-<img src="https://dcbadge.vercel.app/api/server/DISCORD_INVITE_HERE">
+<a href="[DISCORD_INVITE_LINK_HERE](https://discord.gg/Kz9knjPE)">
+<img src="https://dcbadge.vercel.app/api/server/[DISCORD_INVITE_HERE](https://discord.gg/Kz9knjPE)">
 </a>
 </p>
 <h3 align="center">ProjectName | A Seamless Login & Scheduling System</h3>
