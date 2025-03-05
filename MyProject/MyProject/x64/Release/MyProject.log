@@ -1,6 +1,3 @@
 ﻿  MyForm.cpp
-C:\Users\LadoPato_212\source\repos\MyProject\MyProject\MyForm.h(30,3): error C2535: 'MyProject::MyForm::MyForm(void)': member function already defined or declared
-  (compiling source file 'MyForm.cpp')
-      C:\Users\LadoPato_212\source\repos\MyProject\MyProject\MyForm.h(18,3):
-      see declaration of 'MyProject::MyForm::MyForm'
-  
+  MyForm.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  MyProject.vcxproj -> C:\Users\LadoPato_212\source\repos\MyProject\x64\Release\MyProject.exe

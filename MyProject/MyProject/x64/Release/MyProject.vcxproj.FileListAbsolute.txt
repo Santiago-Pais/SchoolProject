@@ -1,0 +1,3 @@
+C:\Users\LadoPato_212\source\repos\MyProject\MyProject\x64\Release\MyProject.vcxproj.AssemblyReference.cache
+C:\Users\LadoPato_212\source\repos\MyProject\MyProject\x64\Release\MyProject.MyForm.resources
+C:\Users\LadoPato_212\source\repos\MyProject\MyProject\x64\Release\MyProject.vcxproj.GenerateResource.cache
