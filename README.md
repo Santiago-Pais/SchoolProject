@@ -8,7 +8,7 @@
 
 <p align="center">
 <a href="https://discord.gg/Kz9knjPE">
-<img src="https://dcbadge.vercel.app/api/server/Kz9knjPE">
+<img src="https://dcbadge.vercel.app/api/server/f5EzdP4SNM">
 </a>
 </p>
 <h3 align="center">Tan-flo-Work | A Seamless Login & Scheduling System</h3>
