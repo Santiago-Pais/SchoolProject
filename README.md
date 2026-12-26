@@ -1,57 +1,29 @@
 # Tan-flo-Work
 
-# Tan-flo-Work, is currently in <strong>WIP</strong>. Development is ongoing to bring a seamless experience.
+A login and sign-up screen for Windows, made as a school project in C++ with Windows Forms.
 
-<h1>DOES NOT WORK YET.</h1>
+![Login screen](ignore/assets/cat.jpeg)
 
-<hr/>
+## What it does now
 
-<p align="center">
-<a href="https://discord.gg/Kz9knjPE">
-<img src="https://dcbadge.vercel.app/api/server/f5EzdP4SNM">
-</a>
-</p>
-<h3 align="center">Tan-flo-Work | A Seamless Login & Scheduling System</h3>
+- Login screen with username and password
+- Sign-up screen with email and password confirmation
+- Switches between the two screens
 
-<hr/>
+This is only the interface: accounts are not saved or checked yet.
 
-# About
-Tan-flo-Work is an open-source interface for seamless user authentication and meeting scheduling. The goal is to provide a minimal yet powerful system for login, sign-up, and calendar-based meeting organization.<br>
-It is currently in active development and new features are being added regularly.
+## Ideas for later
 
-## Screenshots
-<table>
-	<tr>
-		<td width="500">
-			<img src="https://raw.githubusercontent.com/Afk-cracked/SchoolProject/main/ignore/assets/cat.jpeg" height="100%">
-		</td>
-		<td width="500">
-			<img src="https://raw.githubusercontent.com/Afk-cracked/SchoolProject/main/ignore/assets/IMG_2963.png" height="100%">
-		</td>
-	</tr>
-</table>
+- [ ] Connect the login and sign-up to a database
+- [ ] Calendar to schedule meetings
+- [ ] User roles and an admin panel
 
-<hr/>
+## How to run it
 
-## Features (Planned & In Development)
-- Secure authentication (Login & Sign-up)
-- User roles & permissions
-- Calendar integration for scheduling meetings
-- Email notifications & reminders
+1. Install Visual Studio 2022 with C++/CLI support and .NET Framework 4.8.
+2. Open `MyProject/MyProject.sln`.
+3. Build and run.
 
-## Roadmap
-We are actively working on the following:
-- [ ] Login & Sign-up system
-- [ ] Calendar-based meeting scheduling
-- [ ] Email notifications
-- [ ] User dashboard & admin panel
-- [ ] Final UI
+## Made by
 
-<hr/>
-
-## Disclaimer
-This is a work-in-progress (WIP) project. Some features may not be fully functional yet. Contributions and suggestions are welcome!
-
-<hr/>
-
-— Made with love by Tango | Unflot | Gohan . <3
+Tango, Unflot and Gohan, in 2025.
